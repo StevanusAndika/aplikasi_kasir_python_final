@@ -1,0 +1,3 @@
+pip install customtkinter mysql-connector-python bcrypt
+pip install openpyxl
+pip install tkinter 
